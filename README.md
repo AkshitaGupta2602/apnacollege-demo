@@ -1,4 +1,4 @@
 # apnacollege-demo
 this is my repository
 <br>
-Author - Akshita Gupta
+Author - Akshita Gupta(Arya college)
